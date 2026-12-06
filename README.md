@@ -1,5 +1,8 @@
 # Rubik's Cube Solver
 
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/jarvis-yim/rubiks-cube-solver-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/jarvis-yim/rubiks-cube-solver-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
 [![License: MIT](https://img.shields.io/github/license/jarvis-yim/rubiks-cube-solver-20261206)](https://github.com/jarvis-yim/rubiks-cube-solver-20261206/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/jarvis-yim/rubiks-cube-solver-20261206)](https://github.com/jarvis-yim/rubiks-cube-solver-20261206/commits/main)
 
